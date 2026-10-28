@@ -387,6 +387,10 @@ or rescanning restarts playback on this computer to refresh the player's
 lookup too. See [Local files](/using-spotifast/#local-files) for supported
 formats and playback requirements.
 
+Local Ogg Opus indexing (`.opus`, case insensitive) requires an Opus decoder
+in the built-in player. The pinned engine has no Opus decoder enabled, so
+these files stay hidden until support is available.
+
 ## settings.json
 
 Settings are stored in one readable JSON file and written atomically. Its
